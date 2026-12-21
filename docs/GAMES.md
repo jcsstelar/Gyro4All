@@ -1,4 +1,4 @@
-# Gyro4All: games
+is:issue state:open is:issue state:open # Gyro4All: games
 
 - [Supported games](#supported-games): tested and working
 - [Games and engines to be tested next](#games-and-engines-to-be-tested-next): not supported yet
@@ -155,6 +155,7 @@
 | Terminator: resistance | ✅ Works | Unreal Engine 4 | x64 | DX11: the `F10` panel isn't verified in this game yet |
 | The Evil Within | ✅ Works (tested on the Epic version) | id Tech 5 | x64 | Install next to `EvilWithin.exe` in the game's main folder. Rename `msvcp140.dll`. |
 | The Evil Within 2 | ✅ Works (tested on the Epic version) | id Tech 5 | x64 | Install next to `TEW2.exe` in the game's main folder. Rename `msvcp140.dll`. |
+| The Gunk | ✅ Works (tested on the Steam version) | Unreal Engine 4 | x64 | Install in `The Gunk\Dust\Binaries\Win64`, next to the `*-shipping.exe` |
 | Titanfall 2 | ✅ Works (tested on the EA app and Steam versions) | Source (Respawn) | x64 | EA app version: install in `bin\x64_retail`, **not** next to `Titanfall2.exe` (it never loads a `winmm.dll` from the main folder). Steam version: install next to `Titanfall2.exe` in the game's main folder (Steam's overlay, loaded even when it's turned off, takes Windows' own `winmm.dll` before the game would load the one in `bin\x64_retail`). If Gyro4All fails to load, close the game, go to **EA app → Settings → Application → In-game overlay → Turn it off** | 
 | Tomb Raider (2013) | ✅ Works (tested on the GOG version) | Foundation | x86 | 32-bit: use the **x86** release (`Gyro4All-v<version>-x86.zip`). Needs win32 [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader): Next to `TombRaider.exe`: the ASI Loader's DLL named `xinput9_1_0.dll`, Gyro4All's `winmm.dll` renamed to `gyro4all.asi`. |
 | Valor Mortis | ✅ Works | Unreal Engine 5.7.3 | x64 | |
@@ -164,6 +165,7 @@
 | Visage | ✅ Works | Unreal Engine 4.24.3 | x64 | DX11: the `F10` panel isn't verified in this game yet (or change settings in `gyrolib.ini`). |
 | Warhammer 40,000: Boltgun II | ✅ Works | Unreal Engine 5 | x64 | Install next to the game's `*-Win64-Shipping.exe`, in its `Binaries\Win64` folder. |
 | Warhammer 40,000: Space Marine 2 | ✅⚠️ Solo / private lobbies only, **with EasyAntiCheat disabled** (tested on the Steam version) | Swarm Engine | x64 | Install in `client_pc\root\bin\pc`, next to `Warhammer 40000 Space Marine 2 - Retail.exe`. Rename `msvcp140.dll` in that folder (e.g. to `.bak` incompatible VC++ old runtime shipped). |
+| We Happy Few | ✅ Works (tested on the Steam version) | Unreal Engine 4 | x64 | Install in `..\GlimpseGame\Binaries\Win64`, next to the `GlimpseGame.exe` Rename `msvcp140.dll`|
 | Wolfenstein II: The New Colossus | ✅ Works (tested on the Game Pass / Microsoft Store version) | id Tech 6.5 | x64 | Install next to `NewColossus_x64vk.exe`  | 
 | Wolfenstein: The New Order | ✅ Works (tested on the Game Pass / Microsoft Store and GOG versions) | id Tech 5 | x64 | Install next to `WolfNewOrder_x64.exe` in the game's main folder |
 | Zombie Army 4: Dead War | ✅ Works (tested on the Epic version) | Asura | x64 | Install in `bin`, next to `ZA4_vulkan.exe` and `ZA4_dx12.exe`. Denuvo: if the game shows error `88500006` after installing or updating Gyro4All, wait 24 hours. Single-player only: never play online co-op with it. |
